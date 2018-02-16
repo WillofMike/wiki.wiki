@@ -1,10 +1,40 @@
-Welcome to the Ethereum Tutorial.
+Welcome to the Hyperledger Tutorial.
 
-## What is Ethereum?
-- Ethereum is a peer to peer network that never utilizes a third party. 
- - Peers are then verified by another node 
- - Since there isn't a primary server and the files are verifying another private key. This makes it a decentralized network that doesn't rely on a primary source. 
- - Once the block is mined, then the miners are compensated to keep the network honest. 
-  - These nodes are then triggered from a user's private key number 
-  - Once the node is triggered it then needs to be mined to show "Proof of Work" in order to validate the smart contract. 
+## What is Hyperledger?
+- Hyperledger is a decentralized wallet that allows different "Marbles", these are known as assests (this could be data, house, car any type of transaction). 
 
+## How does Hyperledger work?
+  * Let's imagine that we have 2 organizations
+    1. Fry Factory and Potato Farm
+       * Both of these organizations need to make sure that they can secure orders between each other 
+         1. To secure these orders they will use something called SDK's (Software development kits)
+             - This will trigger a "proposal" to alert someone or a "peer"
+                * Within these organizations are people that work and talk with each other
+                  * We'll call these peers
+                  * Each peer will have their own physical copy of a ledger within the blockchain
+         2. Once a peer(s) accepts the proposal
+            - The proposal will respond with an endorsement back to the SDK WITH A KEY!!!
+               * "Hey bud I got word that you need some potatoes. To make sure no one steals them. Here is a secret password only you and I will use."
+         3. The SDK will (Package it up real nice for the orderer) then send a invocation request to the orderer
+            - This is really important
+             1. The orderer will verify all the crypto materials
+                - Verify's the policies between the Fry factory and the Farmer
+                - If the orderer notices that all the rules are not satisfied. It will disconnect from the chain and won't proceed with the transaction. 
+                  1. You can go back and see what happened in the ledger to determine with the transaction didn't push through. All the information is stored on the ledger, but it won't change the state of the ledger. 
+                  2. This is why it is so important because you can easily audit this ledger. 
+         4. Once the orderer verifies the that all the crypto materials are a match. 
+             - It will then send the invocation back to ALL of the peers stating that there is a valid transaction. 
+                - Please apply it to the ledger. 
+             - Important to note that the orderer decides which process will happen first to make sure that the rules are satisfied.  
+         5. Both orderers for the organizations are the ones that make sure everything is communicating correctly and that nothing is mismatched. 
+            - Each organization will take care of their own ordering system to make sure that their own system isn't compromised. 
+- This model is specifically really good at making sure that double spending won't happen. 
+### This is a basic way of how hyperledger fabric works
+
+## Build the Blockchain
+1. Let's build a blockchain app in Hyperledger Composer
+   1. To start we're going to be conceptually talking about the layers to the blockchain model
+      1. It starts with the _Hyperledger Fabric_
+          * This is the technical network that the application will be built on top of
+             * This contains the Key Value: store, chaincode, peers and consensus 
+      2. The next layer is the _Business Network_    
