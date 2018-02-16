@@ -38,3 +38,4 @@ Welcome to the Hyperledger Tutorial.
           * This is the technical network that the application will be built on top of
              * This contains the Key Value: store, chaincode, peers and consensus 
       2. The next layer is the _Business Network_    
+          * This contains all of the participants, identity, assets, registries and transactions {events} & {links}
