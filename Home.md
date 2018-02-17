@@ -1,7 +1,7 @@
 Welcome to the Hyperledger Tutorial.
 
 ## What is Hyperledger?
-- Hyperledger is a decentralized wallet that allows different "Marbles", these are known as assests (this could be data, house, car any type of transaction). 
+- Hyperledger is a decentralized wallet that allows different "Marbles", these are known as assests (this could be data, house, car any type of value within a transaction). 
 
 ## How does Hyperledger work?
   * Let's imagine that we have 2 organizations
