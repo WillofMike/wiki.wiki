@@ -31,7 +31,7 @@ Welcome to the Hyperledger Tutorial.
 - This model is specifically really good at making sure that double spending won't happen. 
 ### This is a basic way of how hyperledger fabric works
 
-## Build the Blockchain
+## Build the Blockchain (Conceptually)
 1. Let's build a blockchain app in Hyperledger Composer
    1. To start we're going to be conceptually talking about the layers to the blockchain model
       1. It starts with the _Hyperledger Fabric_
@@ -39,3 +39,12 @@ Welcome to the Hyperledger Tutorial.
              * This contains the Key Value: store, chaincode, peers and consensus 
       2. The next layer is the _Business Network_    
           * This contains all of the participants, identity, assets, registries and transactions {events} & {links}
+      3. You're going to have registries that will reside in the _Business Network_
+          * The registries will communicate with each other based upon the rules provided
+             * Example: If someone is looking to sell their car. 
+                  1. They place the car into the vehicle registry. 
+                      * This vehicle registry will then communicate the new data over to another registry called listing registry
+                  2. The listings registry is where buyers can view the vehicles information and bid against other buyers.
+                  3. The auctioneer can also view and finalize the highest bidder from this registry.
+
+## Hyperledger Playground
