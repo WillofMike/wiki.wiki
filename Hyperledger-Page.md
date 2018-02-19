@@ -47,4 +47,26 @@
                   2. The listings registry is where buyers can view the vehicles information and bid against other buyers.
                   3. The auctioneer can also view and finalize the highest bidder from this registry.
 
+## Building a Hyperledger APP (Step by Step) 
+1. Go to the playground docs and make sure your machine has all of the necessary prerequisites. 
+2. Now you want to make sure that you have the Composer CLI and the git clone installed. 
+   1. The install will take a moment
+   2. The install will check to see what version your on and 
+      1. It will start a local Hyperledger Fabric
+      2. Then it will deploy a very simple Digital Property Network
+      3. Once successful, then it will show the basic properties of the Business Network
+3. Run the command ```docker ps -a ```
+   1. It will show all the containers that your currently operating on the machine
+      1. It will show the member services which shows you who is allowed on the fabric
+      2. A single Peer which will allow a single entry point into the fabric
+      3. Hyperledger chain container, this is where the network is actually executing
+         1. This is where we will write our logic
+COMMENT: If you would like a slightly more visual way, download and run (kitematic (Beta)- this will install and run Docker on your machine)
+* You can see the containers on the left hand side and you can click on the individual containers and view all of the logs within that container
+1. So, now we have a Fabric running and now we've deployed one _Business Network_ already
+   1. Lets create one from scratch
+2. Let's jump into the Hyperledger Playground
+   1. [Hyperledger Playgound](https://composer-playground.mybluemix.net)
+      1. Once you get to this page, click on "_Let's Blockchain_"
+
 ## Hyperledger Playground
