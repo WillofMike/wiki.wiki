@@ -85,6 +85,41 @@ COMMENT: If you would like a slightly more visual way, download and run (kitemat
    2. Within the Model File
       1. Define the "_Account Asset_"
          * When you're finished it should look like this
-         
+```/**
+ * Sample business network definition.
+ */
+namespace org.acme.sample
+
+asset Account identified by accountId {
+ o String accountId
+ --> Customer owner
+ o Double balance
+}
+
+participant Customer identified by customerId {
+ o String customerId
+ o String firstName
+ o String lastName
+}
+
+transaction AccountTransfer {
+ o String AccountTransfer
+ --> Account from 
+ --> Account to
+ o Double amount
+} 
+```
+* You file should have an: 
+  1. Account
+     1. The owner of the account 
+     2. The account must have a balance
+  2. Customer should have it's own ID, as well as a First name and Last
+  3. When there is a transfer of money from one account to another account
+     1. There needs a transaction ID (this is automatically done for us)
+        * The documentation states that there isn't a need to define a transactionId b/c they do that for you already
+     2. You need to identify that a value will transfer out of one account and into another
+        1. There is a From Account
+        2. Transferred into the To Account
+        3. Then you need to specify the amount being transferred
 
 ## Hyperledger Playground
