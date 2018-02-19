@@ -47,7 +47,8 @@
                   2. The listings registry is where buyers can view the vehicles information and bid against other buyers.
                   3. The auctioneer can also view and finalize the highest bidder from this registry.
 
-## Building a Hyperledger APP (Step by Step) 
+## Building a Hyperledger APP (Step by Step - Quick Spin up) 
+### -> [Video Demonstation Here](https://www.youtube.com/watch?v=t5wZvmZGuAY)
 1. Go to the playground docs and make sure your machine has all of the necessary prerequisites. 
 2. Now you want to make sure that you have the Composer CLI and the git clone installed. 
    1. The install will take a moment
@@ -63,10 +64,27 @@
          1. This is where we will write our logic
 COMMENT: If you would like a slightly more visual way, download and run (kitematic (Beta)- this will install and run Docker on your machine)
 * You can see the containers on the left hand side and you can click on the individual containers and view all of the logs within that container
+## Building a Hyperledger APP (Step by Step From Scratch) 
 1. So, now we have a Fabric running and now we've deployed one _Business Network_ already
-   1. Lets create one from scratch
+   1. Lets create one from scratch 
 2. Let's jump into the Hyperledger Playground
    1. [Hyperledger Playgound](https://composer-playground.mybluemix.net)
       1. Once you get to this page, click on "_Let's Blockchain_"
+      2. Here you're going to see the basic layout of a business network
+      3. On the left side, you will see all of the available files for the "_Business Network_" model
+3. There should be four types of files
+   1. The Readme.md
+   2. The Model File
+      1. This is where your assets, participants and transactions will be defined
+   3. The Script File
+      1. This is where your logic of the application will go
+   4. This is Access control file
+      1. This is where you will allow all of your permissions to reside
+4. We want to create a Digital Bank (Because they're so popular)
+   1. One of the main assets that a Bank needs to keep track of is the bank account itself
+   2. Within the Model File
+      1. Define the "_Account Asset_"
+         * When you're finished it should look like this
+         
 
 ## Hyperledger Playground
