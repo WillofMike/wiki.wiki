@@ -1,4 +1,4 @@
-## Welcome to Cardano
+## Cardano wiki
 
 ### Cardano 
 * is a 3rd Generation blockchain
