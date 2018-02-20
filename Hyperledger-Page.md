@@ -121,5 +121,15 @@ transaction AccountTransfer {
         1. There is a From Account
         2. Transferred into the To Account
         3. Then you need to specify the amount being transferred
+  4. Now we need to update within browser (Click the update button)
+5. Now in the top of the GUI you should see two tabs
+  1. One that says "_Define_"
+  2. One that says "_Test_"
+     1. Click on the one that says "_Test_"
+     2. You will notice that this is essentially the schema for your database
+        1. Here you will see on the left side of the page where you've defined your "_Account, Customer, Transactions(AccountTransfer)_" because you modeled them in the network
+        2. Now you will notice that there aren't any instances yet
+           * This is because you haven't created any yet. Before we do so. We must write the logic for the Business Network first. 
+
 
 ## Hyperledger Playground
